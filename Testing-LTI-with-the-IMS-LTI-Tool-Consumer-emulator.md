@@ -21,9 +21,7 @@ authors:
 - Complete the *Registration settings* with the values from your *LTI consumer*. 
 - Add the role *Learner* in *User Data > Roles*. 
 
-If you need to add custom parameters check *Display optional parameters* and fill in your parameters. 
-
-The syntax for *Custom Parameters* is:
+If you need to add custom parameters check *Display optional parameters* and fill in your parameters, using the following syntax:
 
 ```
     x_tao_tools={"areaMasking":true, "magnifier":false, "eliminator":true, "lineReader":true}
