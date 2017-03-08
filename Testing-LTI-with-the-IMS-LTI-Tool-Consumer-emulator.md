@@ -23,7 +23,7 @@ authors:
 
 If you need to add custom parameters check *Display optional parameters* and fill in your parameters, using the following syntax:
 
-```
+```ini
     x_tao_tools={"areaMasking":true, "magnifier":false, "eliminator":true, "lineReader":true}
     approved_os=<class name>
     approved_browser=<class name>
