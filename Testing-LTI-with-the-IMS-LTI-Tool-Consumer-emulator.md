@@ -10,7 +10,7 @@ authors:
 
 In the TAO main menu select *Settings (the gears) -> LTI consumers*. Set the label for instance to *IMS*, the *key* and the *secret* to any value. Click on *Create*.
 
-Open *Deliveries* and select LTI. This creates a URL in the *Launch URL* field. Go back to yout newly created LTI consumer and paste the URL in the *Callback URL* field.
+Open *Deliveries* and select LTI. This creates a URL in the *Launch URL* field. Go back to your newly created LTI consumer and paste the URL in the *Callback URL* field.
 
 
 ## Tasks on the LTI emulator
