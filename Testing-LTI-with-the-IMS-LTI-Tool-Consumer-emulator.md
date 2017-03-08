@@ -33,6 +33,6 @@ The syntax for *Custom Parameters* is:
     secure=<true | false>
     max_attempts=<integer>
 ```
-The class names for *Browser* and *OS* can be configured in *Settings (the gears) -> Web Browsers Lists, resp. OS Lists*. The `x_tao_tools` depend on `/config/taoQtiTest/testRunner.conf.php`. 
+The class names for *Browser* and *OS* can be configured in *Settings -> Web Browsers Lists, resp. OS Lists*. The `x_tao_tools` depend on `/config/taoQtiTest/testRunner.conf.php`. 
 
 Eventually click on *Save data*, then on *Launch TP*.
