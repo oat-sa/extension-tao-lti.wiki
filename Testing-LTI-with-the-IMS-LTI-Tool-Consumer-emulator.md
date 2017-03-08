@@ -15,7 +15,6 @@ Open *Deliveries* and select LTI. This creates a URL in the *Launch URL* field. 
 
 ## Tasks on the LTI emulator
 
-Open [http://lti.tools/test/tc.php](http://lti.tools/test/tc.php) and complete the *Registration settings* with the values from your *LTI consumer*. Add the role *Learner* in *User Data > Roles*. Click on *Save data*, then on *Launch TP*.
+Open [http://lti.tools/test/tc.php](http://lti.tools/test/tc.php) and complete the *Registration settings* with the values from your *LTI consumer*. Add the role *Learner* in *User Data > Roles*. 
 
-## Advanced Configuration
-If you want to add custom parameters check *Display optional parameters* and fill in your parameters. Click on *Save data*, then on *Launch TP*.
+If you need to add custom parameters check *Display optional parameters* and fill in your parameters. Click on *Save data*, then on *Launch TP*.
