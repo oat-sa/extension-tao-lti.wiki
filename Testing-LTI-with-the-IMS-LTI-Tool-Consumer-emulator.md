@@ -24,13 +24,9 @@ authors:
 If you need to add custom parameters check *Display optional parameters* and fill in your parameters, using the following syntax:
 
 ```ini
-    x_tao_tools={"areaMasking":true, "magnifier":false, "eliminator":true, "lineReader":true}
-    approved_os=<class name>
-    approved_browser=<class name>
     proctored=<true | false>
-    secure=<true | false>
     max_attempts=<integer>
 ```
-The class names for *Browser* and *OS* can be configured in *Settings -> Web Browsers Lists, resp. OS Lists*. The available `x_tao_tools` depend on `/config/taoQtiTest/testRunner.conf.php`. 
+Certain extensions may have there own configuration options. 
 
 Eventually click on *Save data*, then on *Launch TP*.
