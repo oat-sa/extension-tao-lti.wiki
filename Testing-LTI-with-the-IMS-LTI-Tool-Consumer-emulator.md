@@ -32,7 +32,6 @@ Certain extensions may have there own configuration options.
 Eventually click on *Save data*, then on *Launch TP*.
 
 ## Act as a Proctor
-# extension-lti-proctoring
 The LTI Proctoring extension makes the proctoring interface available via LTI
 
 The endpoint (Launch URL) for this service to proctor a specific delivery is:
