@@ -26,6 +26,7 @@ If you need to add custom parameters check *Display optional parameters* and fil
 ```ini
     proctored=<true | false>
     max_attempts=<integer>
+    theme=<string theme_id>
 ```
 Certain extensions may have there own configuration options. 
 
